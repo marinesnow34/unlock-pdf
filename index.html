@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Unlock PDF - Remove PDF Password Online | Free &amp; Secure</title>
+  <meta name="description" content="Remove password protection from PDF files instantly. 100% client-side processing - your files never leave your browser. Free, secure, no signup required.">
+  <meta name="keywords" content="unlock pdf, remove pdf password, pdf password remover, pdf unlocker, free pdf unlock, online pdf tools, PDF 잠금 해제, PDF ロック解除">
+  <link rel="canonical" href="https://marinesnow34.github.io/unlock-pdf/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Unlock PDF - Remove PDF Password Online">
+  <meta property="og:description" content="Remove password protection from PDF files instantly. 100% client-side - your files never leave your browser.">
+  <meta property="og:url" content="https://marinesnow34.github.io/unlock-pdf/">
+  <meta property="og:site_name" content="Unlock PDF">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Unlock PDF - Remove PDF Password Online">
+  <meta name="twitter:description" content="Remove password protection from PDF files instantly. 100% client-side processing.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔓</text></svg>">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Unlock PDF",
+    "url": "https://marinesnow34.github.io/unlock-pdf/",
+    "description": "Remove password protection from PDF files. 100% client-side, free, no signup.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="header-logo" onclick="return false;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+        <path d="M7 11V7a5 5 0 0 1 9.9-1"/>
+      </svg>
+      <span>Unlock PDF</span>
+    </a>
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="en" aria-label="Switch to English">EN</button>
+      <button class="lang-btn" data-lang="ko" aria-label="한국어로 전환">한국어</button>
+      <button class="lang-btn" data-lang="ja" aria-label="日本語に切り替え">日本語</button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <div class="container">
+
+      <!-- Hero -->
+      <section class="hero">
+        <h1 data-i18n="header.title">Unlock PDF</h1>
+        <p data-i18n="header.subtitle">Remove password protection from your PDF files</p>
+        <div class="privacy-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <span data-i18n="privacy.badge">100% Client-Side</span>
+        </div>
+      </section>
+
+      <!-- Upload Area -->
+      <div id="upload-area" class="upload-area">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="17 8 12 3 7 8"/>
+          <line x1="12" y1="3" x2="12" y2="15"/>
+        </svg>
+        <h3 data-i18n="upload.title">Drop your PDF here</h3>
+        <p data-i18n="upload.subtitle">or click to select a file</p>
+        <p class="hint" data-i18n="upload.hint">Only PDF files are supported</p>
+        <input type="file" id="file-input" accept=".pdf,application/pdf" hidden>
+      </div>
+
+      <!-- File Info -->
+      <div id="file-info" class="file-info">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+        </svg>
+        <div class="file-info-text">
+          <div id="file-name" class="file-name"></div>
+          <div id="file-size" class="file-size"></div>
+        </div>
+        <button id="remove-file" class="remove-file" aria-label="Remove file">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Password Section -->
+      <div id="password-section" class="password-section">
+        <label data-i18n="password.label" for="password-input">Enter PDF Password</label>
+        <div class="password-input-group">
+          <input type="password" id="password-input" data-i18n-placeholder="password.placeholder" placeholder="Password" autocomplete="off">
+          <button id="unlock-btn" class="btn-primary" data-i18n="password.unlock">Unlock PDF</button>
+        </div>
+      </div>
+
+      <!-- Messages -->
+      <div id="error-message" class="error-message" role="alert" aria-live="polite"></div>
+      <div id="info-message" class="info-message" role="status" aria-live="polite"></div>
+
+      <!-- Success Section -->
+      <div id="success-section" class="success-section">
+        <div class="success-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          <span data-i18n="download.title">Your PDF is unlocked!</span>
+        </div>
+        <button id="download-btn" class="btn-download">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span data-i18n="download.button">Download Unlocked PDF</span>
+        </button>
+        <p class="download-note" data-i18n="download.note">The unlocked PDF is re-rendered as high-quality images. Text selection may not be available.</p>
+      </div>
+
+      <!-- Preview Section -->
+      <div id="preview-section" class="preview-section">
+        <div class="preview-header">
+          <h3 data-i18n="preview.title">Preview</h3>
+          <div class="preview-nav">
+            <button id="prev-page" disabled aria-label="Previous page">&larr;</button>
+            <span id="page-info"></span>
+            <button id="next-page" disabled aria-label="Next page">&rarr;</button>
+          </div>
+        </div>
+        <div class="preview-canvas-wrapper">
+          <canvas id="preview-canvas"></canvas>
+        </div>
+      </div>
+
+      <!-- Reset -->
+      <div class="reset-wrapper">
+        <button id="reset-btn" class="btn-reset" data-i18n="reset">Unlock Another PDF</button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p data-i18n="footer.privacy">Your privacy is our priority. All processing happens locally in your browser using JavaScript. No files are ever uploaded to any server. We don't collect any data.</p>
+    <div class="footer-links">
+      <a href="https://github.com/marinesnow34/unlock-pdf" target="_blank" rel="noopener" data-i18n="footer.github">View on GitHub</a>
+    </div>
+  </footer>
+
+  <!-- Libraries (CDN with SRI) -->
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"
+          integrity="sha384-/1qUCSGwTur9vjf/z9lmu/eCUYbpOTgSjmpbMQZ1/CtX2v/WcAIKqRv+U1DUCG6e"
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"
+          integrity="sha384-en/ztfPSRkGfME4KIm05joYXynqzUgbsG5nMrj/xEFAHXkeZfO3yMK8QQ+mP7p1/"
+          crossorigin="anonymous"></script>
+
+  <!-- App -->
+  <script>
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+  </script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

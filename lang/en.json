@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Unlock PDF - Remove PDF Password Online | Free & Secure",
+    "description": "Remove password protection from PDF files instantly. 100% client-side processing - your files never leave your browser."
+  },
+  "header": {
+    "title": "Unlock PDF",
+    "subtitle": "Remove password protection from your PDF files"
+  },
+  "privacy": {
+    "badge": "100% Client-Side",
+    "description": "Your files are processed entirely in your browser. Nothing is uploaded to any server."
+  },
+  "upload": {
+    "title": "Drop your PDF here",
+    "subtitle": "or click to select a file",
+    "hint": "Only PDF files are supported"
+  },
+  "password": {
+    "label": "Enter PDF Password",
+    "placeholder": "Password",
+    "unlock": "Unlock PDF",
+    "unlocking": "Unlocking..."
+  },
+  "preview": {
+    "title": "Preview",
+    "page": "Page",
+    "of": "of"
+  },
+  "download": {
+    "title": "Your PDF is unlocked!",
+    "button": "Download Unlocked PDF",
+    "filename": "unlocked",
+    "note": "The unlocked PDF is re-rendered as high-quality images. Text selection may not be available."
+  },
+  "error": {
+    "wrongPassword": "Incorrect password. Please try again.",
+    "notEncrypted": "This PDF is not password-protected.",
+    "invalidFile": "Invalid PDF file. Please select a valid PDF.",
+    "processingFailed": "Failed to process the PDF. Please try again.",
+    "fileTooLarge": "File is too large. Maximum size is 100 MB."
+  },
+  "reset": "Unlock Another PDF",
+  "footer": {
+    "privacy": "Your privacy is our priority. All processing happens locally in your browser using JavaScript. No files are ever uploaded to any server. We don't collect any data.",
+    "github": "View on GitHub"
+  }
+}
