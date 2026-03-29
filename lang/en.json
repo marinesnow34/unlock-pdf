@@ -8,7 +8,7 @@
     "subtitle": "Remove password protection from your PDF files"
   },
   "privacy": {
-    "badge": "100% Client-Side",
+    "badge": "100% Private",
     "description": "Your files are processed entirely in your browser. Nothing is uploaded to any server."
   },
   "upload": {
@@ -31,6 +31,7 @@
     "title": "Your PDF is unlocked!",
     "button": "Download Unlocked PDF",
     "filename": "unlocked",
+    "filenameLabel": "File name",
     "note": "The unlocked PDF is re-rendered as high-quality images. Text selection may not be available."
   },
   "error": {
@@ -42,7 +43,7 @@
   },
   "reset": "Unlock Another PDF",
   "footer": {
-    "privacy": "Your privacy is our priority. All processing happens locally in your browser using JavaScript. No files are ever uploaded to any server. We don't collect any data.",
+    "privacy": "Your files never leave your device. Everything is processed right here in your browser — nothing is uploaded, and no data is collected.",
     "github": "View on GitHub"
   }
 }

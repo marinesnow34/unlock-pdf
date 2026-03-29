@@ -400,6 +400,56 @@ main {
   margin-top: 16px;
 }
 
+.filename-group {
+  margin-top: 16px;
+  text-align: left;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.filename-group label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 6px;
+}
+
+.filename-input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: border-color var(--transition);
+}
+
+.filename-input-wrapper:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.filename-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  outline: none;
+  font-size: 0.875rem;
+  font-family: var(--font-sans);
+  min-width: 0;
+}
+
+.filename-ext {
+  padding: 10px 12px;
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-left: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
 .download-note {
   margin-top: 12px;
   font-size: 0.75rem;

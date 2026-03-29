@@ -31,6 +31,7 @@
   var infoMessage = $('#info-message');
   var successSection = $('#success-section');
   var downloadBtn = $('#download-btn');
+  var filenameInput = $('#filename-input');
   var previewSection = $('#preview-section');
   var previewCanvas = $('#preview-canvas');
   var prevPageBtn = $('#prev-page');
@@ -256,9 +257,9 @@
 
   function handleDownload() {
     if (!state.unlockedBlob) return;
-    var prefix = window.i18n.t('download.filename');
-    var baseName = state.fileName.replace(/\.pdf$/i, '');
-    var downloadName = baseName + '_' + prefix + '.pdf';
+    var name = filenameInput.value.trim();
+    if (!name) name = state.fileName.replace(/\.pdf$/i, '');
+    var downloadName = name + '.pdf';
 
     var url = URL.createObjectURL(state.unlockedBlob);
     var a = document.createElement('a');
@@ -271,6 +272,9 @@
   }
 
   function showSuccess() {
+    var prefix = window.i18n.t('download.filename');
+    var baseName = state.fileName.replace(/\.pdf$/i, '');
+    filenameInput.value = baseName + '_' + prefix;
     successSection.classList.add('visible');
     previewSection.classList.add('visible');
     resetBtn.classList.add('visible');

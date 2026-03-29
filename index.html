@@ -76,7 +76,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
           </svg>
-          <span data-i18n="privacy.badge">100% Client-Side</span>
+          <span data-i18n="privacy.badge">100% Private</span>
         </div>
       </section>
 
@@ -133,6 +133,13 @@
           </svg>
           <span data-i18n="download.title">Your PDF is unlocked!</span>
         </div>
+        <div class="filename-group">
+          <label data-i18n="download.filenameLabel" for="filename-input">File name</label>
+          <div class="filename-input-wrapper">
+            <input type="text" id="filename-input" class="filename-input">
+            <span class="filename-ext">.pdf</span>
+          </div>
+        </div>
         <button id="download-btn" class="btn-download">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
@@ -169,7 +176,7 @@
 
   <!-- Footer -->
   <footer>
-    <p data-i18n="footer.privacy">Your privacy is our priority. All processing happens locally in your browser using JavaScript. No files are ever uploaded to any server. We don't collect any data.</p>
+    <p data-i18n="footer.privacy">Your files never leave your device. Everything is processed right here in your browser — nothing is uploaded, and no data is collected.</p>
     <div class="footer-links">
       <a href="https://github.com/marinesnow34/unlock-pdf" target="_blank" rel="noopener" data-i18n="footer.github">View on GitHub</a>
     </div>
